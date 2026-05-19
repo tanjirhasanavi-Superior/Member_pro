@@ -1,0 +1,152 @@
+body {
+    background: #f4f7fb;
+    font-family: Arial, sans-serif;
+}
+.auth-bg {
+    background: linear-gradient(135deg, #0f172a, #2563eb);
+}
+.auth-card {
+    width: 100%;
+    max-width: 430px;
+    background: #fff;
+    border-radius: 22px;
+    padding: 28px;
+}
+.logo-circle, .profile-placeholder {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    background: #2563eb;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    font-weight: bold;
+}
+.top-nav {
+    background: #111827;
+}
+.page-wrap {
+    min-height: calc(100vh - 56px);
+}
+.dashboard-hero {
+    background: linear-gradient(135deg, #1e40af, #7c3aed);
+    color: #fff;
+    border-radius: 24px;
+    padding: 30px;
+    box-shadow: 0 12px 35px rgba(30, 64, 175, 0.20);
+}
+.stat-card {
+    color: #fff;
+    border-radius: 20px;
+    padding: 22px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    box-shadow: 0 10px 25px rgba(0,0,0,.08);
+}
+.stat-card i {
+    font-size: 32px;
+}
+.stat-card h3 {
+    margin: 0;
+    font-weight: 700;
+}
+.stat-card p {
+    margin: 0;
+    opacity: .9;
+}
+.stat-card.blue { background: #2563eb; }
+.stat-card.purple { background: #7c3aed; }
+.stat-card.orange { background: #ea580c; }
+.stat-card.green { background: #16a34a; }
+.feature-card {
+    border: 1px solid #e5e7eb;
+    border-radius: 18px;
+    padding: 18px;
+    background: #fff;
+    transition: .2s;
+}
+.feature-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 24px rgba(0,0,0,.08);
+}
+.feature-list a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    text-decoration: none;
+    color: #111827;
+    border-radius: 12px;
+    margin-bottom: 8px;
+    background: #f9fafb;
+}
+.feature-list a:hover {
+    background: #e0ecff;
+    color: #1d4ed8;
+}
+.notification-item, .message-box, .comment-box {
+    border-left: 4px solid #d1d5db;
+    padding: 10px 12px;
+    background: #f9fafb;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+.notification-item.unread {
+    border-left-color: #dc2626;
+    background: #fff7ed;
+}
+.profile-img {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #e5e7eb;
+}
+.kanban-scroll {
+    overflow-x: auto;
+}
+.kanban-board {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(250px, 1fr));
+    gap: 16px;
+    min-width: 1200px;
+}
+.kanban-column {
+    background: #eef2f7;
+    border-radius: 18px;
+    padding: 14px;
+    min-height: 430px;
+}
+.kanban-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+.task-card {
+    background: #fff;
+    border-radius: 14px;
+    padding: 14px;
+    margin-bottom: 12px;
+    border-left: 6px solid #94a3b8;
+    box-shadow: 0 4px 12px rgba(0,0,0,.05);
+}
+.task-card.status-todo { border-left-color: #64748b; }
+.task-card.status-in_progress { border-left-color: #f97316; }
+.task-card.status-review { border-left-color: #8b5cf6; }
+.task-card.status-blocked { border-left-color: #dc2626; }
+.task-card.status-done { border-left-color: #22c55e; }
+.task-updated {
+    outline: 3px solid #22c55e;
+}
+.empty-task {
+    color: #6b7280;
+    background: #fff;
+    border-radius: 12px;
+    padding: 14px;
+    text-align: center;
+}
